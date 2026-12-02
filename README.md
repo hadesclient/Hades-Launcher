@@ -2,15 +2,15 @@
   <img src="assets/logo.png" alt="Hades Launcher Logo" width="136" />
 </p>
 
-<h1 align="center">🔥 HADES LAUNCHER v4.0.0</h1>
+<h1 align="center">🔥 HADES LAUNCHER — BETA</h1>
 
 <p align="center">
-  <strong>Resmi Minecraft: Java Edition Launcher &amp; Ultra FPS PvP Client</strong><br/>
+  <strong>Resmi Minecraft: Java Edition Launcher &amp; Ultra FPS PvP Client (Beta Sürümü)</strong><br/>
   Windows PC (.exe) · Android (Yakında)
 </p>
 
 <p align="center">
-  <a href="https://github.com/hadesclient/Hades-Launcher/releases/latest"><strong>⬇️ WINDOWS İÇİN İNDİR (v4.0.0)</strong></a>
+  <a href="https://github.com/hadesclient/Hades-Launcher/releases/tag/beta"><strong>⬇️ WINDOWS BETA İNDİR</strong></a>
   &nbsp;·&nbsp;
   <a href="https://discord.gg/hades"><strong>💬 HADES DISCORD</strong></a>
 </p>
@@ -19,11 +19,11 @@
 
 ## ⬇️ İndirme
 
-En güncel kurulum dosyasını [**Releases (v4.0.0)**](https://github.com/hadesclient/Hades-Launcher/releases/latest) sayfasından tek tıkla indirebilirsin:
+En güncel **Beta** kurulum dosyasını [**Releases (BETA)**](https://github.com/hadesclient/Hades-Launcher/releases/tag/beta) sayfasından tek tıkla indirebilirsin:
 
 | Platform | Dosya | Durum |
 | --- | --- | --- |
-| **🖥️ Windows PC** | `HadesClient-Setup-4.0.0.exe` | ✅ Yayında |
+| **🖥️ Windows PC** | `HadesClient-Setup-4.0.0.exe` | 🧪 BETA Yayında |
 | **📱 Android** | `HadesLauncher.apk` | ⏳ Yakında |
 
 ---
